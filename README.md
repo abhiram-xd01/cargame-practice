@@ -1,10 +1,10 @@
-#Car Game v1.0
+# Car Game v1.0
 
 A simple terminal-based car simulator written in Python.
 
 This project was built as a beginner Python project to practice variables, loops, conditions, user input handling, and state management.
 
-##Features
+## Features
 
 * Start the car
 * Stop the car
@@ -19,7 +19,7 @@ This project was built as a beginner Python project to practice variables, loops
 * Prevent acceleration without enough fuel
 * Prevent stopping the engine while the car is moving
 
-##Available Commands
+## Available Commands
 
 | Command      | Description                     |
 | ------------ | ------------------------------- |
@@ -33,33 +33,30 @@ This project was built as a beginner Python project to practice variables, loops
 | `help`       | Show available commands         |
 | `quit`       | Exit the game                   |
 
-##Example
+## Example
 
 ```
 > start
 Car started... Ready to go!
 
 > accelerate
-Car accelerated.
-Current speed: 10 km/h
-Fuel level: 90%
+Car accelerated. Current speed: 10 km/h Fuel level: 90%
 
 > status
-Speed: 10 km/h
-Fuel: 90%
+Car is started. Current speed: 10 km/h Fuel level: 90%
 
 > brake
-Current speed: 0 km/h
+Car braked. Current speed: 0 km/h
 
 > stop
 Car stopped.
 ```
 
-##Technologies Used
+## Technologies Used
 
 * Python 3
 
-##Learning Goals
+## Learning Goals
 
 This project helped practice:
 
@@ -71,23 +68,23 @@ This project helped practice:
 * Debugging
 * Git and GitHub workflow
 
-##Future Updates
+## Future Updates
 
-###v1.1
+### v1.1
 
 * Distance tracking
 * Distance command
 
-###v1.2
+### v1.2
 
 * Speed limits
 * Improved status display
 
-###v2.0
+### v2.0
 
 * Object-Oriented Programming (Car class)
 * Save and load functionality
 
-##Author
+## Author
 
 Created by ABHIIIIII as a Python learning project.
