@@ -38,11 +38,11 @@ It helps practice:
 - Movement restrictions
 
 ### v1.1 New Features
-- 📏 Distance tracking system
-- 🚗 `drive` command 
-- ⛽ Speed-based fuel consumption 
-- 📊 Improved status display 
-- ⚙ More realistic driving simulation
+-  Distance tracking system
+-  `drive` command 
+-  Speed-based fuel consumption 
+-  Improved status display 
+-  More realistic driving simulation
 
 ---
 
